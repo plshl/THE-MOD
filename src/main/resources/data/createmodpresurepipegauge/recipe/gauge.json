@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    " P ",
+    " R "
+  ],
+  "key": {
+    "I": { "item": "create:iron_sheet" },
+    "P": { "item": "create:fluid_pipe" },
+    "R": { "item": "minecraft:redstone" }
+  },
+  "result": {
+    "id": "createmodpresurepipegauge:gauge",
+    "count": 1
+  }
+}
